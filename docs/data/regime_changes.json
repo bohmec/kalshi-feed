@@ -1,5 +1,45 @@
 [
   {
+    "timestamp": "2026-11-30T15:01:06.476295Z",
+    "market_id": "KXGDPYEAR-30",
+    "question": "US real GDP growth in 2030?",
+    "from_regime": "Low Confidence",
+    "to_regime": "Macro-Driven",
+    "metrics_snapshot": {
+      "nexus_score": 25.1
+    }
+  },
+  {
+    "timestamp": "2026-11-30T15:01:06.476295Z",
+    "market_id": "KXGDPYEAR-35",
+    "question": "US real GDP growth in 2035?",
+    "from_regime": "Low Confidence",
+    "to_regime": "Macro-Driven",
+    "metrics_snapshot": {
+      "nexus_score": 11.0
+    }
+  },
+  {
+    "timestamp": "2026-11-30T15:01:06.476295Z",
+    "market_id": "KXGDPYEAR-36",
+    "question": "US real GDP growth in 2036?",
+    "from_regime": "Low Confidence",
+    "to_regime": "Macro-Driven",
+    "metrics_snapshot": {
+      "nexus_score": 2.5
+    }
+  },
+  {
+    "timestamp": "2026-11-30T15:01:06.476295Z",
+    "market_id": "KXGDPYEAR-33",
+    "question": "US real GDP growth in 2033?",
+    "from_regime": "Low Confidence",
+    "to_regime": "Macro-Driven",
+    "metrics_snapshot": {
+      "nexus_score": 3.4
+    }
+  },
+  {
     "timestamp": "2026-11-30T14:31:05.764976Z",
     "market_id": "KXSPACEXMARS-30",
     "question": "Will SpaceX land anything successfully on Mars before 2030?",
@@ -457,46 +497,6 @@
     "to_regime": "Macro-Driven",
     "metrics_snapshot": {
       "nexus_score": 36.7
-    }
-  },
-  {
-    "timestamp": "2026-11-18T15:01:24.406971Z",
-    "market_id": "KXPERFORMBONDSONG-35",
-    "question": "Next James Bond film: Artist performing the James Bond Theme",
-    "from_regime": "Macro-Driven",
-    "to_regime": "Low Confidence",
-    "metrics_snapshot": {
-      "nexus_score": 15.6
-    }
-  },
-  {
-    "timestamp": "2026-11-18T15:01:24.406971Z",
-    "market_id": "KXEARTHQUAKECALIFORNIA-35",
-    "question": "Will there be an at least 8.0 magnitude earthquake in California before 2035?",
-    "from_regime": "Macro-Driven",
-    "to_regime": "Low Confidence",
-    "metrics_snapshot": {
-      "nexus_score": 42.5
-    }
-  },
-  {
-    "timestamp": "2026-11-17T01:31:49.553490Z",
-    "market_id": "EUEXIT",
-    "question": "EU loses a member before 2030?",
-    "from_regime": "Macro-Driven",
-    "to_regime": "Low Confidence",
-    "metrics_snapshot": {
-      "nexus_score": 41.9
-    }
-  },
-  {
-    "timestamp": "2026-11-16T19:02:01.470477Z",
-    "market_id": "EUEXIT",
-    "question": "EU loses a member before 2030?",
-    "from_regime": "Low Confidence",
-    "to_regime": "Macro-Driven",
-    "metrics_snapshot": {
-      "nexus_score": 33.5
     }
   }
 ]
