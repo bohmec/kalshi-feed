@@ -1,5 +1,15 @@
 [
   {
+    "timestamp": "2026-11-30T14:31:05.764976Z",
+    "market_id": "KXSPACEXMARS-30",
+    "question": "Will SpaceX land anything successfully on Mars before 2030?",
+    "from_regime": "Low Confidence",
+    "to_regime": "Macro-Driven",
+    "metrics_snapshot": {
+      "nexus_score": 8.9
+    }
+  },
+  {
     "timestamp": "2026-11-27T20:31:02.921585Z",
     "market_id": "KXNEXTISRAELPM-45JAN01",
     "question": "Who will succeed Netanyahu as Prime Minister of Israel?",
@@ -487,16 +497,6 @@
     "to_regime": "Macro-Driven",
     "metrics_snapshot": {
       "nexus_score": 33.5
-    }
-  },
-  {
-    "timestamp": "2026-11-16T19:02:01.470477Z",
-    "market_id": "KXNEXTSPEAKER-31",
-    "question": "Who will be the next Speaker of the House?",
-    "from_regime": "Macro-Driven",
-    "to_regime": "Low Confidence",
-    "metrics_snapshot": {
-      "nexus_score": 17.2
     }
   }
 ]
