@@ -3,13 +3,13 @@
     "id": "KXONIONACT-30JAN01",
     "question": "Will the Onion Futures Act be repealed?: Will the Onion Futures Act be repealed before Jan 1, 2030?",
     "current_price": 0.295,
-    "volume": 5120064,
+    "volume": 5120072,
     "nexus_score": 23.4,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.295
@@ -45,7 +45,7 @@
     "display_state": "Calibrating",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.994
@@ -81,7 +81,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.167
@@ -119,7 +119,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.03,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.825
@@ -157,7 +157,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.78
@@ -193,7 +193,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.36
@@ -224,12 +224,12 @@
     "question": "Which party will win the next UK general election?: The Labour party",
     "current_price": 0.385,
     "volume": 275212,
-    "nexus_score": 22.1,
+    "nexus_score": 21.9,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
-    "macro_sensitivity": 0.03,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "macro_sensitivity": 0.04,
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.39
@@ -249,7 +249,7 @@
     ],
     "c1": 0.0,
     "c2": 0.0,
-    "c3": 97.3,
+    "c3": 96.0,
     "c4": 8.3,
     "slug": "KXUKPARTY-29",
     "platform": "kalshi",
@@ -265,7 +265,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.5515
@@ -295,7 +295,7 @@
     "id": "KXPERFORMROLE007",
     "question": "Next James Bond film: Actress cast as a Bond girl: Will Margaret Qualley perform as a principal female character opposite James Bond referred to by major entertainment media as a \u201cBond girl\u201d in the next James Bond film?",
     "current_price": 0.315,
-    "volume": 194147,
+    "volume": 194158,
     "nexus_score": 23.5,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
@@ -303,7 +303,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.315
@@ -330,6 +330,42 @@
     "algorithm_version": "v6"
   },
   {
+    "id": "KXNEXTISRAELPM-45JAN01",
+    "question": "Who will succeed Netanyahu as Prime Minister of Israel?: ::",
+    "current_price": 0.815,
+    "volume": 163356,
+    "nexus_score": 24.3,
+    "market_state": "Low Confidence",
+    "display_state": "Fragile",
+    "flags": [],
+    "macro_sensitivity": 0.0,
+    "last_updated": "2026-12-02T20:32:01Z",
+    "sparkline": [
+      {
+        "p": 0.9385
+      },
+      {
+        "p": 0.94
+      },
+      {
+        "p": 0.9375
+      },
+      {
+        "p": 0.9375
+      },
+      {
+        "p": 0.815
+      }
+    ],
+    "c1": 0.0,
+    "c2": 0.0,
+    "c3": 100.0,
+    "c4": 14.3,
+    "slug": "KXNEXTISRAELPM-45JAN01",
+    "platform": "kalshi",
+    "algorithm_version": "v6"
+  },
+  {
     "id": "KXGDPYEAR-36",
     "question": "US real GDP growth in 2036?: GDP growth in 2036?",
     "current_price": 0.185,
@@ -339,7 +375,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.03,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.185
@@ -359,7 +395,7 @@
     ],
     "c1": 0.0,
     "c2": 0.0,
-    "c3": 96.7,
+    "c3": 97.3,
     "c4": 4.7,
     "slug": "KXGDPYEAR-36",
     "platform": "kalshi",
@@ -375,7 +411,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.705
@@ -402,42 +438,6 @@
     "algorithm_version": "v6"
   },
   {
-    "id": "KXNEXTISRAELPM-45JAN01",
-    "question": "Who will succeed Netanyahu as Prime Minister of Israel?: ::",
-    "current_price": 0.89,
-    "volume": 157771,
-    "nexus_score": 24.3,
-    "market_state": "Low Confidence",
-    "display_state": "Fragile",
-    "flags": [],
-    "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
-    "sparkline": [
-      {
-        "p": 0.9385
-      },
-      {
-        "p": 0.94
-      },
-      {
-        "p": 0.9375
-      },
-      {
-        "p": 0.9375
-      },
-      {
-        "p": 0.89
-      }
-    ],
-    "c1": 0.0,
-    "c2": 0.0,
-    "c3": 100.0,
-    "c4": 14.3,
-    "slug": "KXNEXTISRAELPM-45JAN01",
-    "platform": "kalshi",
-    "algorithm_version": "v6"
-  },
-  {
     "id": "KXGDPYEAR-33",
     "question": "US real GDP growth in 2033?: GDP growth in 2033?",
     "current_price": 0.17,
@@ -449,7 +449,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.17
@@ -487,7 +487,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.15
@@ -523,7 +523,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.065
@@ -559,7 +559,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.13
@@ -595,7 +595,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.02,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.11
@@ -631,7 +631,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.0725
@@ -667,7 +667,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.26
@@ -703,7 +703,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.01,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.685
@@ -739,7 +739,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.555
@@ -775,7 +775,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.445
@@ -813,7 +813,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.01,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.135
@@ -825,7 +825,7 @@
         "p": 0.135
       },
       {
-        "p": 0.135
+        "p": 0.125
       },
       {
         "p": 0.135
@@ -842,7 +842,7 @@
   {
     "id": "KXTIMEDECADE20S-30",
     "question": "Time's Person of the Decade: Who will Time name as Person of the Decade?",
-    "current_price": 0.405,
+    "current_price": 0.415,
     "volume": 72225,
     "nexus_score": 23.7,
     "market_state": "Low Confidence",
@@ -851,7 +851,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.345
@@ -863,10 +863,10 @@
         "p": 0.385
       },
       {
-        "p": 0.385
+        "p": 0.39
       },
       {
-        "p": 0.405
+        "p": 0.415
       }
     ],
     "c1": 0.0,
@@ -889,7 +889,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.815
@@ -918,17 +918,17 @@
   {
     "id": "KXNEXTATLFED-30JAN01",
     "question": "Who will be the next President of the Federal Reserve Bank of Atlanta?: Will Michael Faulkender be the next President of the Federal Reserve Bank of Atlanta before Jan 1, 2030?",
-    "current_price": 0.435,
+    "current_price": 0.45,
     "volume": 69117,
-    "nexus_score": 22.2,
+    "nexus_score": 22.1,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
-        "p": 0.435
+        "p": 0.45
       },
       {
         "p": 0.45
@@ -940,13 +940,13 @@
         "p": 0.435
       },
       {
-        "p": 0.435
+        "p": 0.45
       }
     ],
     "c1": 0.0,
     "c2": 0.0,
     "c3": 100.0,
-    "c4": 7.3,
+    "c4": 7.0,
     "slug": "KXNEXTATLFED-30JAN01",
     "platform": "kalshi",
     "algorithm_version": "v6"
@@ -961,7 +961,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.695
@@ -997,7 +997,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.07,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.219
@@ -1035,7 +1035,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.625
@@ -1071,7 +1071,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.29
@@ -1107,7 +1107,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.19
@@ -1143,7 +1143,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.5185
@@ -1179,7 +1179,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.03,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.13
@@ -1191,7 +1191,7 @@
         "p": 0.125
       },
       {
-        "p": 0.125
+        "p": 0.13
       },
       {
         "p": 0.13
@@ -1208,14 +1208,14 @@
   {
     "id": "KXINXPARTYCOMBO-30JAN",
     "question": "2029 S&P 500 change \u00d7 2028 winner: Will a Democrat win in 2028 AND the 2029 S&P 500 change be 10% to 20%?",
-    "current_price": 0.155,
+    "current_price": 0.16,
     "volume": 54762,
     "nexus_score": 23.7,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.155
@@ -1230,7 +1230,7 @@
         "p": 0.155
       },
       {
-        "p": 0.155
+        "p": 0.16
       }
     ],
     "c1": 0.0,
@@ -1244,16 +1244,16 @@
   {
     "id": "KXPERFORMBONDSONG-35",
     "question": "Next James Bond film: Artist performing the James Bond Theme: Who will perform the next James Bond Song?",
-    "current_price": 0.27,
-    "volume": 50657,
-    "nexus_score": 23.7,
+    "current_price": 0.355,
+    "volume": 50782,
+    "nexus_score": 23.9,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.3
@@ -1265,16 +1265,16 @@
         "p": 0.295
       },
       {
-        "p": 0.28
+        "p": 0.27
       },
       {
-        "p": 0.27
+        "p": 0.355
       }
     ],
     "c1": 0.0,
     "c2": 0.0,
     "c3": 100.0,
-    "c4": 12.3,
+    "c4": 13.0,
     "slug": "KXPERFORMBONDSONG-35",
     "platform": "kalshi",
     "algorithm_version": "v6"
@@ -1282,14 +1282,14 @@
   {
     "id": "KXNEXTTRILLIONAIRE-33",
     "question": "Who will be the world's second trillionaire?: Will Jeff Bezos be the world's second trillionaire?",
-    "current_price": 0.235,
+    "current_price": 0.245,
     "volume": 47609,
-    "nexus_score": 22.8,
+    "nexus_score": 22.9,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.24
@@ -1304,13 +1304,13 @@
         "p": 0.24
       },
       {
-        "p": 0.235
+        "p": 0.245
       }
     ],
     "c1": 0.0,
     "c2": 0.0,
     "c3": 100.0,
-    "c4": 9.3,
+    "c4": 9.7,
     "slug": "KXNEXTTRILLIONAIRE-33",
     "platform": "kalshi",
     "algorithm_version": "v6"
@@ -1325,7 +1325,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.33
@@ -1361,7 +1361,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.135
@@ -1397,7 +1397,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.1205
@@ -1409,7 +1409,7 @@
         "p": 0.1205
       },
       {
-        "p": 0.1205
+        "p": 0.12
       },
       {
         "p": 0.115
@@ -1425,30 +1425,30 @@
   },
   {
     "id": "KXNCAAFCOACHLEAVE-26KWHI",
-    "question": "When will Kyle Whittingham leave Michigan?: Kyle Whittingham out before Jan 1, 2027",
-    "current_price": 0.955,
-    "volume": 44534,
+    "question": "When will Kyle Whittingham leave Michigan?: Kyle Whittingham out before Jan 1, 2028",
+    "current_price": 0.945,
+    "volume": 44589,
     "nexus_score": null,
     "market_state": "Initializing",
     "display_state": "Initializing",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
-        "p": 0.755
+        "p": 0.94
       },
       {
-        "p": 0.75
+        "p": 0.94
       },
       {
-        "p": 0.745
+        "p": 0.935
       },
       {
-        "p": 0.865
+        "p": 0.945
       },
       {
-        "p": 0.955
+        "p": 0.945
       }
     ],
     "c1": null,
@@ -1469,7 +1469,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.061
@@ -1507,7 +1507,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.165
@@ -1545,7 +1545,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.855
@@ -1574,14 +1574,14 @@
   {
     "id": "KXINDIANPM-29APR30",
     "question": "Who will become Prime Minister of India after next general election?: :: BJP",
-    "current_price": 0.34,
+    "current_price": 0.355,
     "volume": 36660,
-    "nexus_score": 42.4,
+    "nexus_score": 41.6,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.34
@@ -1596,11 +1596,11 @@
         "p": 0.34
       },
       {
-        "p": 0.34
+        "p": 0.355
       }
     ],
     "c1": 50.7,
-    "c2": 4.1,
+    "c2": 3.3,
     "c3": 100.0,
     "c4": 10.3,
     "slug": "KXINDIANPM-29APR30",
@@ -1610,22 +1610,22 @@
   {
     "id": "KXRSA2048-RSAB",
     "question": "Will the RSA-2048 challenge number be factored?: Will the RSA-2048 challenge number be factored before 2035?",
-    "current_price": 0.82,
-    "volume": 36413,
-    "nexus_score": 32.9,
+    "current_price": 0.76,
+    "volume": 36552,
+    "nexus_score": 33.2,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.765
       },
       {
-        "p": 0.765
+        "p": 0.76
       },
       {
         "p": 0.76
@@ -1634,11 +1634,11 @@
         "p": 0.755
       },
       {
-        "p": 0.82
+        "p": 0.76
       }
     ],
     "c1": 50.7,
-    "c2": 0.0,
+    "c2": 0.3,
     "c3": 100.0,
     "c4": 9.0,
     "slug": "KXRSA2048-RSAB",
@@ -1655,7 +1655,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.875
@@ -1691,7 +1691,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.291
@@ -1727,7 +1727,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.0825
@@ -1758,15 +1758,15 @@
     "question": "Iowa to Reach the CFP before the 2030 season: Will Iowa qualify for the CFP after Issuance and before the 2030-31 season?",
     "current_price": 0.985,
     "volume": 35341,
-    "nexus_score": 41.5,
+    "nexus_score": 41.6,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
-        "p": 0.985
+        "p": 0.98
       },
       {
         "p": 0.98
@@ -1782,9 +1782,9 @@
       }
     ],
     "c1": 50.7,
-    "c2": 9.3,
+    "c2": 9.4,
     "c3": 100.0,
-    "c4": 6.3,
+    "c4": 6.7,
     "slug": "KXNCAAFTFUT-30IOWA",
     "platform": "kalshi",
     "algorithm_version": "v6"
@@ -1799,7 +1799,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-02T20:02:13Z",
+    "last_updated": "2026-12-02T20:32:01Z",
     "sparkline": [
       {
         "p": 0.565
@@ -1818,7 +1818,7 @@
       }
     ],
     "c1": 50.3,
-    "c2": 15.3,
+    "c2": 15.4,
     "c3": 100.0,
     "c4": 7.3,
     "slug": "KXNCAAFTFUT-30NEB",
