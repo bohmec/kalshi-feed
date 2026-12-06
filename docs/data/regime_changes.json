@@ -1,5 +1,25 @@
 [
   {
+    "timestamp": "2026-12-06T14:31:32.406038Z",
+    "market_id": "KXPERSONPRESFUENTES-45",
+    "question": "Will Nick Fuentes become President of the United States before 2045?",
+    "from_regime": "Low Confidence",
+    "to_regime": "Macro-Driven",
+    "metrics_snapshot": {
+      "nexus_score": 14.4
+    }
+  },
+  {
+    "timestamp": "2026-12-06T14:31:32.406038Z",
+    "market_id": "KXPRIMEENGCONSUMPTION-30",
+    "question": "What will be the largest source of global primary energy consumption in 2030?",
+    "from_regime": "Low Confidence",
+    "to_regime": "Macro-Driven",
+    "metrics_snapshot": {
+      "nexus_score": 16.0
+    }
+  },
+  {
     "timestamp": "2026-12-05T00:01:31.368934Z",
     "market_id": "KXGDPYEAR-30",
     "question": "US real GDP growth in 2030?",
@@ -477,26 +497,6 @@
     "to_regime": "Low Confidence",
     "metrics_snapshot": {
       "nexus_score": 23.0
-    }
-  },
-  {
-    "timestamp": "2026-11-22T14:02:00.279219Z",
-    "market_id": "KXGDPYEAR-33",
-    "question": "US real GDP growth in 2033?",
-    "from_regime": "Low Confidence",
-    "to_regime": "Macro-Driven",
-    "metrics_snapshot": {
-      "nexus_score": 11.6
-    }
-  },
-  {
-    "timestamp": "2026-11-22T13:31:52.681421Z",
-    "market_id": "KXELONMARS-99",
-    "question": "Will Elon Musk visit Mars in his lifetime?",
-    "from_regime": "Low Confidence",
-    "to_regime": "Macro-Driven",
-    "metrics_snapshot": {
-      "nexus_score": 11.8
     }
   }
 ]
