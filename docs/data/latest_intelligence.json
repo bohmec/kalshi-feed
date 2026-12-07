@@ -9,7 +9,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.275
@@ -45,7 +45,7 @@
     "display_state": "Calibrating",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.9955
@@ -75,13 +75,13 @@
     "id": "KXWC-30",
     "question": "2030 FIFA World Cup Champion: Will Spain win the 2030 FIFA Men's World Cup?",
     "current_price": 0.1655,
-    "volume": 1137767,
+    "volume": 1137783,
     "nexus_score": 24.1,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.165
@@ -119,7 +119,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.735
@@ -157,7 +157,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.805
@@ -193,7 +193,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.405
@@ -229,7 +229,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.385
@@ -256,46 +256,10 @@
     "algorithm_version": "v6"
   },
   {
-    "id": "KXMOONMAN-31",
-    "question": "Which country will be the next to send humans to the Moon?: Which country will be the next to send humans to the Moon?",
-    "current_price": 0.5515,
-    "volume": 234124,
-    "nexus_score": 23.8,
-    "market_state": "Low Confidence",
-    "display_state": "Fragile",
-    "flags": [],
-    "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
-    "sparkline": [
-      {
-        "p": 0.5515
-      },
-      {
-        "p": 0.5515
-      },
-      {
-        "p": 0.5515
-      },
-      {
-        "p": 0.5515
-      },
-      {
-        "p": 0.5515
-      }
-    ],
-    "c1": 0.0,
-    "c2": 0.0,
-    "c3": 100.0,
-    "c4": 12.7,
-    "slug": "KXMOONMAN-31",
-    "platform": "kalshi",
-    "algorithm_version": "v6"
-  },
-  {
     "id": "KXPERFORMROLE007",
     "question": "Next James Bond film: Actress cast as a Bond girl: Will Margaret Qualley perform as a principal female character opposite James Bond referred to by major entertainment media as a \u201cBond girl\u201d in the next James Bond film?",
     "current_price": 0.315,
-    "volume": 232557,
+    "volume": 236569,
     "nexus_score": 23.7,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
@@ -303,7 +267,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.315
@@ -330,31 +294,67 @@
     "algorithm_version": "v6"
   },
   {
+    "id": "KXMOONMAN-31",
+    "question": "Which country will be the next to send humans to the Moon?: Which country will be the next to send humans to the Moon?",
+    "current_price": 0.5515,
+    "volume": 234124,
+    "nexus_score": 23.8,
+    "market_state": "Low Confidence",
+    "display_state": "Fragile",
+    "flags": [],
+    "macro_sensitivity": 0.0,
+    "last_updated": "2026-12-07T09:01:37Z",
+    "sparkline": [
+      {
+        "p": 0.5515
+      },
+      {
+        "p": 0.5515
+      },
+      {
+        "p": 0.5515
+      },
+      {
+        "p": 0.5515
+      },
+      {
+        "p": 0.5515
+      }
+    ],
+    "c1": 0.0,
+    "c2": 0.0,
+    "c3": 100.0,
+    "c4": 12.7,
+    "slug": "KXMOONMAN-31",
+    "platform": "kalshi",
+    "algorithm_version": "v6"
+  },
+  {
     "id": "KXNEXTISRAELPM-45JAN01",
     "question": "Who will succeed Netanyahu as Prime Minister of Israel?: ::",
-    "current_price": 0.9145,
+    "current_price": 0.914,
     "volume": 171220,
     "nexus_score": 24.4,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
-        "p": 0.915
+        "p": 0.93
       },
       {
         "p": 0.946
       },
       {
-        "p": 0.949
-      },
-      {
         "p": 0.954
       },
       {
-        "p": 0.9145
+        "p": 0.9545
+      },
+      {
+        "p": 0.914
       }
     ],
     "c1": 0.0,
@@ -375,7 +375,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.05,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.195
@@ -411,7 +411,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.71
@@ -449,7 +449,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.1,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.16
@@ -487,7 +487,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.135
@@ -523,7 +523,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.065
@@ -559,7 +559,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.165
@@ -595,7 +595,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.11
@@ -631,7 +631,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.0725
@@ -667,10 +667,10 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
-        "p": 0.26
+        "p": 0.265
       },
       {
         "p": 0.265
@@ -703,7 +703,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.66
@@ -739,7 +739,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.555
@@ -775,7 +775,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.445
@@ -813,7 +813,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.125
@@ -844,14 +844,14 @@
     "question": "Time's Person of the Decade: Who will Time name as Person of the Decade?",
     "current_price": 0.385,
     "volume": 74286,
-    "nexus_score": 23.1,
+    "nexus_score": 23.2,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [
       "Contested"
     ],
-    "macro_sensitivity": 0.03,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "macro_sensitivity": 0.02,
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.4
@@ -871,7 +871,7 @@
     ],
     "c1": 0.0,
     "c2": 0.0,
-    "c3": 97.3,
+    "c3": 98.0,
     "c4": 11.7,
     "slug": "KXTIMEDECADE20S-30",
     "platform": "kalshi",
@@ -889,7 +889,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.845
@@ -901,7 +901,7 @@
         "p": 0.715
       },
       {
-        "p": 0.715
+        "p": 0.71
       },
       {
         "p": 0.715
@@ -927,7 +927,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.815
@@ -963,7 +963,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.4
@@ -999,7 +999,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.695
@@ -1011,7 +1011,7 @@
         "p": 0.695
       },
       {
-        "p": 0.695
+        "p": 0.69
       },
       {
         "p": 0.68
@@ -1035,7 +1035,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.198
@@ -1073,7 +1073,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.608
@@ -1109,7 +1109,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.265
@@ -1140,12 +1140,12 @@
     "question": "Will Nick Fuentes become President of the United States before 2045?: Will Nick Fuentes become President of the United States before 2045?",
     "current_price": 0.205,
     "volume": 60691,
-    "nexus_score": 22.3,
+    "nexus_score": 22.4,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.19
@@ -1181,7 +1181,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.512
@@ -1217,7 +1217,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.13
@@ -1248,14 +1248,14 @@
     "question": "Will a polynomial-time classical factoring algorithm be found?: Will a polynomial-time classical factoring algorithm be found before 2035?",
     "current_price": 0.525,
     "volume": 55799,
-    "nexus_score": 22.7,
+    "nexus_score": 22.8,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [
       "Contested"
     ],
     "macro_sensitivity": 0.01,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.505
@@ -1267,7 +1267,7 @@
         "p": 0.52
       },
       {
-        "p": 0.52
+        "p": 0.525
       },
       {
         "p": 0.525
@@ -1291,10 +1291,10 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
-        "p": 0.16
+        "p": 0.155
       },
       {
         "p": 0.155
@@ -1329,7 +1329,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.425
@@ -1365,7 +1365,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.24
@@ -1401,7 +1401,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.33
@@ -1437,7 +1437,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.125
@@ -1466,29 +1466,29 @@
   {
     "id": "KXXISUCCESSOR-45JAN01",
     "question": "Who will be named as Xi Jinping's successor?: Will Li Qiang become the next leader of the Chinese Communist Party (CCP) before Jan 1, 2045?",
-    "current_price": 0.106,
+    "current_price": 0.107,
     "volume": 45692,
     "nexus_score": 44.4,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.01,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
-        "p": 0.11
-      },
-      {
-        "p": 0.114
+        "p": 0.113
       },
       {
         "p": 0.113
       },
       {
-        "p": 0.106
+        "p": 0.1085
       },
       {
         "p": 0.106
+      },
+      {
+        "p": 0.107
       }
     ],
     "c1": 51.7,
@@ -1509,7 +1509,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.865
@@ -1521,7 +1521,7 @@
         "p": 0.88
       },
       {
-        "p": 0.875
+        "p": 0.87
       },
       {
         "p": 0.875
@@ -1539,13 +1539,13 @@
     "id": "KXNCAAFCOACHLEAVE-26KDEB",
     "question": "When will Kalen DeBoer leave Alabama?: Kalen DeBoer out before Jan 1, 2028",
     "current_price": 0.79,
-    "volume": 43085,
+    "volume": 43320,
     "nexus_score": null,
     "market_state": "Initializing",
     "display_state": "Initializing",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.71
@@ -1581,7 +1581,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.061
@@ -1617,7 +1617,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.02,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.145
@@ -1648,17 +1648,17 @@
     "question": "When will all Millennium Prize Problems be solved?: Will all remaining Millennium Prize Problems be solved before 2035?",
     "current_price": 0.775,
     "volume": 39996,
-    "nexus_score": 40.7,
+    "nexus_score": 41.0,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
-        "p": 0.7
+        "p": 0.71
       },
       {
         "p": 0.735
@@ -1674,7 +1674,7 @@
       }
     ],
     "c1": 51.0,
-    "c2": 3.0,
+    "c2": 3.2,
     "c3": 100.0,
     "c4": 8.0,
     "slug": "KXMILLENNIUMALL-40",
@@ -1693,7 +1693,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.86
@@ -1729,7 +1729,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.36
@@ -1765,7 +1765,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.875
@@ -1801,7 +1801,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-07T08:31:24Z",
+    "last_updated": "2026-12-07T09:01:37Z",
     "sparkline": [
       {
         "p": 0.087
