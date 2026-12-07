@@ -1,5 +1,15 @@
 [
   {
+    "timestamp": "2026-12-07T16:01:42.088814Z",
+    "market_id": "EVSHARE-30JAN",
+    "question": "EV market share in 2030?",
+    "from_regime": "Low Confidence",
+    "to_regime": "Macro-Driven",
+    "metrics_snapshot": {
+      "nexus_score": 41.3
+    }
+  },
+  {
     "timestamp": "2026-12-06T19:01:36.861982Z",
     "market_id": "KXPERSONPRESFUENTES-45",
     "question": "Will Nick Fuentes become President of the United States before 2045?",
@@ -487,16 +497,6 @@
     "to_regime": "Macro-Driven",
     "metrics_snapshot": {
       "nexus_score": 16.9
-    }
-  },
-  {
-    "timestamp": "2026-11-22T19:01:50.658599Z",
-    "market_id": "KXGDPYEAR-33",
-    "question": "US real GDP growth in 2033?",
-    "from_regime": "Macro-Driven",
-    "to_regime": "Low Confidence",
-    "metrics_snapshot": {
-      "nexus_score": 23.4
     }
   }
 ]
