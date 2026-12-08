@@ -1,5 +1,15 @@
 [
   {
+    "timestamp": "2026-12-08T00:01:38.630727Z",
+    "market_id": "KXNCAAFCOACHLEAVE-26KDEB",
+    "question": "When will Kalen DeBoer leave Alabama?",
+    "from_regime": "Low Confidence",
+    "to_regime": "Volatile",
+    "metrics_snapshot": {
+      "nexus_score": 14.5
+    }
+  },
+  {
     "timestamp": "2026-12-07T16:01:42.088814Z",
     "market_id": "EVSHARE-30JAN",
     "question": "EV market share in 2030?",
@@ -487,16 +497,6 @@
     "to_regime": "Macro-Driven",
     "metrics_snapshot": {
       "nexus_score": 15.5
-    }
-  },
-  {
-    "timestamp": "2026-11-22T19:01:50.658599Z",
-    "market_id": "KXGERELECTION-29MAR25",
-    "question": "Next German federal election winner?",
-    "from_regime": "Low Confidence",
-    "to_regime": "Macro-Driven",
-    "metrics_snapshot": {
-      "nexus_score": 16.9
     }
   }
 ]
