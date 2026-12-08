@@ -9,7 +9,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.275
@@ -39,19 +39,19 @@
     "id": "KXNEXTSPEAKER-31",
     "question": "Who will be the next Speaker of the House?: Will Hakeem Jeffries be the next Speaker of the House?",
     "current_price": 0.9945,
-    "volume": 2434366,
+    "volume": 2434463,
     "nexus_score": 73.7,
     "market_state": "Active",
     "display_state": "Calibrating",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.9955
       },
       {
-        "p": 0.9955
+        "p": 0.995
       },
       {
         "p": 0.995
@@ -75,13 +75,13 @@
     "id": "KXWC-30",
     "question": "2030 FIFA World Cup Champion: Will Spain win the 2030 FIFA Men's World Cup?",
     "current_price": 0.168,
-    "volume": 1138146,
+    "volume": 1138152,
     "nexus_score": 24.2,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.1675
@@ -90,7 +90,7 @@
         "p": 0.1675
       },
       {
-        "p": 0.1675
+        "p": 0.168
       },
       {
         "p": 0.168
@@ -111,7 +111,7 @@
     "id": "KXPNP-32",
     "question": "When will P vs NP be resolved?: Will P vs NP be resolved before 2040?",
     "current_price": 0.73,
-    "volume": 560383,
+    "volume": 560398,
     "nexus_score": 22.5,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
@@ -119,7 +119,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.735
@@ -156,8 +156,8 @@
     "flags": [
       "Contested"
     ],
-    "macro_sensitivity": 0.05,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "macro_sensitivity": 0.06,
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.81
@@ -177,7 +177,7 @@
     ],
     "c1": 0.0,
     "c2": 0.0,
-    "c3": 94.7,
+    "c3": 94.0,
     "c4": 4.3,
     "slug": "KXAGICO-COMP",
     "platform": "kalshi",
@@ -193,7 +193,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.41
@@ -229,7 +229,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.385
@@ -256,46 +256,10 @@
     "algorithm_version": "v6"
   },
   {
-    "id": "KXMOONMAN-31",
-    "question": "Which country will be the next to send humans to the Moon?: Which country will be the next to send humans to the Moon?",
-    "current_price": 0.5515,
-    "volume": 238684,
-    "nexus_score": 23.8,
-    "market_state": "Low Confidence",
-    "display_state": "Fragile",
-    "flags": [],
-    "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
-    "sparkline": [
-      {
-        "p": 0.5515
-      },
-      {
-        "p": 0.5515
-      },
-      {
-        "p": 0.5515
-      },
-      {
-        "p": 0.5515
-      },
-      {
-        "p": 0.5515
-      }
-    ],
-    "c1": 0.0,
-    "c2": 0.0,
-    "c3": 100.0,
-    "c4": 12.7,
-    "slug": "KXMOONMAN-31",
-    "platform": "kalshi",
-    "algorithm_version": "v6"
-  },
-  {
     "id": "KXPERFORMROLE007",
     "question": "Next James Bond film: Actress cast as a Bond girl: Will Margaret Qualley perform as a principal female character opposite James Bond referred to by major entertainment media as a \u201cBond girl\u201d in the next James Bond film?",
     "current_price": 0.315,
-    "volume": 238475,
+    "volume": 239987,
     "nexus_score": 23.7,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
@@ -303,7 +267,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.315
@@ -330,16 +294,52 @@
     "algorithm_version": "v6"
   },
   {
+    "id": "KXMOONMAN-31",
+    "question": "Which country will be the next to send humans to the Moon?: Which country will be the next to send humans to the Moon?",
+    "current_price": 0.5515,
+    "volume": 238686,
+    "nexus_score": 23.8,
+    "market_state": "Low Confidence",
+    "display_state": "Fragile",
+    "flags": [],
+    "macro_sensitivity": 0.0,
+    "last_updated": "2026-12-08T04:01:15Z",
+    "sparkline": [
+      {
+        "p": 0.5515
+      },
+      {
+        "p": 0.5515
+      },
+      {
+        "p": 0.5515
+      },
+      {
+        "p": 0.5515
+      },
+      {
+        "p": 0.5515
+      }
+    ],
+    "c1": 0.0,
+    "c2": 0.0,
+    "c3": 100.0,
+    "c4": 12.7,
+    "slug": "KXMOONMAN-31",
+    "platform": "kalshi",
+    "algorithm_version": "v6"
+  },
+  {
     "id": "KXNEXTISRAELPM-45JAN01",
     "question": "Who will succeed Netanyahu as Prime Minister of Israel?: ::",
-    "current_price": 0.9365,
-    "volume": 172561,
+    "current_price": 0.94,
+    "volume": 172584,
     "nexus_score": 24.4,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.9415
@@ -354,7 +354,7 @@
         "p": 0.9445
       },
       {
-        "p": 0.9365
+        "p": 0.94
       }
     ],
     "c1": 0.0,
@@ -375,7 +375,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.195
@@ -411,7 +411,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.71
@@ -449,7 +449,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.16
@@ -487,7 +487,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.135
@@ -523,7 +523,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.065
@@ -559,7 +559,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.165
@@ -595,7 +595,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.12
@@ -631,7 +631,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.0725
@@ -660,8 +660,8 @@
   {
     "id": "KXNCAAFCOACHLEAVE-26KDEB",
     "question": "When will Kalen DeBoer leave Alabama?: Kalen DeBoer out before Jan 1, 2028",
-    "current_price": 0.535,
-    "volume": 122191,
+    "current_price": 0.53,
+    "volume": 122462,
     "nexus_score": 15.2,
     "market_state": "Volatile",
     "display_state": "Fragile",
@@ -669,22 +669,22 @@
       "Contested"
     ],
     "macro_sensitivity": 0.06,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.795
       },
       {
-        "p": 0.775
+        "p": 0.805
       },
       {
-        "p": 0.795
+        "p": 0.8
       },
       {
-        "p": 0.555
+        "p": 0.62
       },
       {
-        "p": 0.535
+        "p": 0.53
       }
     ],
     "c1": 0.0,
@@ -705,7 +705,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.28
@@ -717,7 +717,7 @@
         "p": 0.28
       },
       {
-        "p": 0.28
+        "p": 0.285
       },
       {
         "p": 0.285
@@ -741,7 +741,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.675
@@ -777,7 +777,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.555
@@ -813,7 +813,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.445
@@ -851,7 +851,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.125
@@ -889,7 +889,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.04,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.385
@@ -898,7 +898,7 @@
         "p": 0.385
       },
       {
-        "p": 0.38
+        "p": 0.385
       },
       {
         "p": 0.37
@@ -927,7 +927,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.715
@@ -965,7 +965,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.815
@@ -1001,7 +1001,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.4
@@ -1037,7 +1037,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.68
@@ -1073,7 +1073,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.195
@@ -1111,7 +1111,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.607
@@ -1147,7 +1147,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.265
@@ -1183,7 +1183,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.205
@@ -1219,7 +1219,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.512
@@ -1255,7 +1255,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.13
@@ -1293,7 +1293,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.505
@@ -1302,7 +1302,7 @@
         "p": 0.505
       },
       {
-        "p": 0.505
+        "p": 0.5
       },
       {
         "p": 0.5
@@ -1331,7 +1331,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.02
@@ -1340,10 +1340,10 @@
         "p": 0.02
       },
       {
-        "p": 0.02
+        "p": 0.095
       },
       {
-        "p": 0.4
+        "p": 0.355
       },
       {
         "p": 0.36
@@ -1367,7 +1367,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.155
@@ -1403,7 +1403,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.1055
@@ -1412,10 +1412,10 @@
         "p": 0.195
       },
       {
-        "p": 0.195
+        "p": 0.205
       },
       {
-        "p": 0.305
+        "p": 0.365
       },
       {
         "p": 0.26
@@ -1423,7 +1423,7 @@
     ],
     "c1": 0.0,
     "c2": 0.0,
-    "c3": 100.0,
+    "c3": 99.3,
     "c4": 6.3,
     "slug": "KXXISUCCESSOR-45JAN01",
     "platform": "kalshi",
@@ -1439,7 +1439,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.25
@@ -1468,20 +1468,20 @@
   {
     "id": "KXSCOTUSAR15-30JAN",
     "question": "Will SCOTUS recognize a right to possess AR-15-style rifles?: Will the Supreme Court rule in favor of Christopher Khaya, Eddie Grant Jr. and other individual plaintiffs in Khaya v. Cook County and Grant v. Higgins?",
-    "current_price": 0.87,
-    "volume": 47099,
-    "nexus_score": 45.2,
+    "current_price": 0.88,
+    "volume": 47154,
+    "nexus_score": 40.9,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
-        "p": 0.825
+        "p": 0.835
       },
       {
-        "p": 0.84
+        "p": 0.845
       },
       {
         "p": 0.855
@@ -1490,13 +1490,13 @@
         "p": 0.85
       },
       {
-        "p": 0.87
+        "p": 0.88
       }
     ],
     "c1": 52.0,
-    "c2": 8.7,
+    "c2": 4.5,
     "c3": 100.0,
-    "c4": 2.7,
+    "c4": 3.0,
     "slug": "KXSCOTUSAR15-30JAN",
     "platform": "kalshi",
     "algorithm_version": "v6"
@@ -1511,7 +1511,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.01,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.33
@@ -1547,7 +1547,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.01,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.135
@@ -1583,7 +1583,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.061
@@ -1621,7 +1621,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.775
@@ -1652,12 +1652,12 @@
     "question": "US real GDP growth in 2030?: 2.6 to 3.0",
     "current_price": 0.145,
     "volume": 40163,
-    "nexus_score": 44.2,
+    "nexus_score": 44.1,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.145
@@ -1696,7 +1696,7 @@
       "Correlated"
     ],
     "macro_sensitivity": 0.25,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.86
@@ -1716,7 +1716,7 @@
     ],
     "c1": 51.0,
     "c2": 12.6,
-    "c3": 75.3,
+    "c3": 74.7,
     "c4": 10.7,
     "slug": "EVSHARE-30JAN",
     "platform": "kalshi",
@@ -1725,14 +1725,14 @@
   {
     "id": "KXINDIANPM-29APR30",
     "question": "Who will become Prime Minister of India after next general election?: :: BJP",
-    "current_price": 0.36,
+    "current_price": 0.365,
     "volume": 36671,
-    "nexus_score": 43.9,
+    "nexus_score": 43.8,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.36
@@ -1747,11 +1747,11 @@
         "p": 0.365
       },
       {
-        "p": 0.36
+        "p": 0.365
       }
     ],
     "c1": 50.7,
-    "c2": 5.5,
+    "c2": 5.4,
     "c3": 100.0,
     "c4": 10.7,
     "slug": "KXINDIANPM-29APR30",
@@ -1768,7 +1768,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.875
@@ -1804,7 +1804,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-08T03:31:10Z",
+    "last_updated": "2026-12-08T04:01:15Z",
     "sparkline": [
       {
         "p": 0.087
