@@ -9,7 +9,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.265
@@ -45,7 +45,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.9955
@@ -81,16 +81,16 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
-        "p": 0.167
+        "p": 0.1665
       },
       {
         "p": 0.168
       },
       {
-        "p": 0.1665
+        "p": 0.167
       },
       {
         "p": 0.167
@@ -119,10 +119,10 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
-        "p": 0.76
+        "p": 0.755
       },
       {
         "p": 0.755
@@ -157,7 +157,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.815
@@ -175,7 +175,7 @@
         "p": 0.815
       }
     ],
-    "c1": 0.3,
+    "c1": 0.7,
     "c2": 0.0,
     "c3": 100.0,
     "c4": 12.0,
@@ -195,7 +195,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.465
@@ -231,7 +231,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.03,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.405
@@ -269,7 +269,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.315
@@ -305,7 +305,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.6155
@@ -335,25 +335,25 @@
     "id": "KXNCAAFCOACHLEAVE-26KDEB",
     "question": "When will Kalen DeBoer leave Alabama?: Kalen DeBoer out before Jan 1, 2028",
     "current_price": 0.39,
-    "volume": 162938,
+    "volume": 163013,
     "nexus_score": 16.2,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
-        "p": 0.575
+        "p": 0.47
       },
       {
-        "p": 0.455
+        "p": 0.46
       },
       {
-        "p": 0.455
+        "p": 0.425
       },
       {
-        "p": 0.41
+        "p": 0.4
       },
       {
         "p": 0.39
@@ -377,7 +377,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.195
@@ -413,7 +413,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.705
@@ -442,35 +442,37 @@
   {
     "id": "KXGDPYEAR-35",
     "question": "US real GDP growth in 2035?: GDP growth in 2035?",
-    "current_price": 0.11,
+    "current_price": 0.13,
     "volume": 157642,
-    "nexus_score": 22.2,
+    "nexus_score": 21.8,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
-    "flags": [],
+    "flags": [
+      "Contested"
+    ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
-        "p": 0.135
+        "p": 0.12
       },
       {
-        "p": 0.135
+        "p": 0.13
       },
       {
-        "p": 0.135
+        "p": 0.12
       },
       {
-        "p": 0.135
+        "p": 0.13
       },
       {
-        "p": 0.11
+        "p": 0.13
       }
     ],
     "c1": 0.0,
     "c2": 0.0,
     "c3": 100.0,
-    "c4": 7.3,
+    "c4": 6.0,
     "slug": "KXGDPYEAR-35",
     "platform": "kalshi",
     "algorithm_version": "v6"
@@ -480,12 +482,12 @@
     "question": "US real GDP growth in 2033?: GDP growth in 2033?",
     "current_price": 0.16,
     "volume": 157542,
-    "nexus_score": 22.6,
+    "nexus_score": 22.4,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.16
@@ -506,7 +508,7 @@
     "c1": 0.0,
     "c2": 0.0,
     "c3": 100.0,
-    "c4": 8.7,
+    "c4": 8.0,
     "slug": "KXGDPYEAR-33",
     "platform": "kalshi",
     "algorithm_version": "v6"
@@ -521,7 +523,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.04,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.064
@@ -557,10 +559,10 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.05,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
-        "p": 0.15
+        "p": 0.14
       },
       {
         "p": 0.14
@@ -593,7 +595,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.11
@@ -629,7 +631,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.0735
@@ -660,12 +662,12 @@
     "question": "Will SpaceX land anything successfully on Mars before 2030?: Will SpaceX land anything on Mars before 2030?",
     "current_price": 0.2,
     "volume": 106411,
-    "nexus_score": 21.6,
+    "nexus_score": 21.5,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.08,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.2
@@ -701,7 +703,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.64
@@ -737,7 +739,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.555
@@ -775,7 +777,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.65
@@ -804,14 +806,14 @@
   {
     "id": "KXGDPYEAR-32",
     "question": "US real GDP growth in 2032?: GDP growth in 2032?",
-    "current_price": 0.115,
+    "current_price": 0.125,
     "volume": 79594,
     "nexus_score": 23.3,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.115
@@ -826,7 +828,7 @@
         "p": 0.115
       },
       {
-        "p": 0.115
+        "p": 0.125
       }
     ],
     "c1": 0.0,
@@ -847,7 +849,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.445
@@ -878,14 +880,14 @@
     "question": "Time's Person of the Decade: Who will Time name as Person of the Decade?",
     "current_price": 0.405,
     "volume": 78588,
-    "nexus_score": 16.7,
+    "nexus_score": 16.3,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [
       "Contested"
     ],
-    "macro_sensitivity": 0.12,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "macro_sensitivity": 0.15,
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.415
@@ -905,7 +907,7 @@
     ],
     "c1": 0.0,
     "c2": 0.0,
-    "c3": 88.0,
+    "c3": 85.3,
     "c4": 11.7,
     "slug": "KXTIMEDECADE20S-30",
     "platform": "kalshi",
@@ -923,7 +925,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.815
@@ -959,7 +961,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.405
@@ -995,7 +997,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.69
@@ -1031,7 +1033,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.186
@@ -1069,7 +1071,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.609
@@ -1105,7 +1107,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.22
@@ -1141,7 +1143,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.21
@@ -1179,7 +1181,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.48
@@ -1215,7 +1217,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.512
@@ -1246,14 +1248,14 @@
     "question": "Next James Bond film: Artist performing the James Bond Theme: Who will perform the next James Bond Song?",
     "current_price": 0.37,
     "volume": 57177,
-    "nexus_score": 23.6,
+    "nexus_score": 23.5,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [
       "Contested"
     ],
-    "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "macro_sensitivity": 0.01,
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.355
@@ -1273,7 +1275,7 @@
     ],
     "c1": 0.0,
     "c2": 0.0,
-    "c3": 99.3,
+    "c3": 98.7,
     "c4": 12.3,
     "slug": "KXPERFORMBONDSONG-35",
     "platform": "kalshi",
@@ -1289,7 +1291,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.135
@@ -1325,7 +1327,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.16
@@ -1361,7 +1363,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.01,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.165
@@ -1399,7 +1401,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.68
@@ -1428,29 +1430,29 @@
   {
     "id": "KXSCOTUSAR15-30JAN",
     "question": "Will SCOTUS recognize a right to possess AR-15-style rifles?: Will the Supreme Court rule in favor of Christopher Khaya, Eddie Grant Jr. and other individual plaintiffs in Khaya v. Cook County and Grant v. Higgins?",
-    "current_price": 0.805,
-    "volume": 49019,
+    "current_price": 0.81,
+    "volume": 49043,
     "nexus_score": 21.2,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
+        "p": 0.81
+      },
+      {
+        "p": 0.8
+      },
+      {
         "p": 0.805
       },
       {
         "p": 0.8
       },
       {
-        "p": 0.8
-      },
-      {
-        "p": 0.805
-      },
-      {
-        "p": 0.805
+        "p": 0.81
       }
     ],
     "c1": 0.0,
@@ -1471,10 +1473,10 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.01,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
-        "p": 0.2
+        "p": 0.205
       },
       {
         "p": 0.205
@@ -1507,13 +1509,13 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.145
       },
       {
-        "p": 0.145
+        "p": 0.14
       },
       {
         "p": 0.14
@@ -1543,7 +1545,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.04,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.335
@@ -1579,7 +1581,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.0615
@@ -1615,7 +1617,7 @@
     "display_state": "Initializing",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.145
@@ -1646,12 +1648,12 @@
     "question": "US real GDP growth in 2030?: 2.6 to 3.0",
     "current_price": 0.145,
     "volume": 40212,
-    "nexus_score": 48.6,
+    "nexus_score": 51.1,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.145
@@ -1670,7 +1672,7 @@
       }
     ],
     "c1": 51.0,
-    "c2": 9.2,
+    "c2": 11.7,
     "c3": 100.0,
     "c4": 13.7,
     "slug": "KXGDPYEAR-30",
@@ -1689,7 +1691,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.86
@@ -1719,13 +1721,13 @@
     "id": "KXNCAAFTFUT-30NDSU",
     "question": "North Dakota St. to Reach the CFP before the 2030 season: Will North Dakota St. qualify for the CFP after Issuance and before the 2030-31 season?",
     "current_price": 0.385,
-    "volume": 36868,
+    "volume": 36929,
     "nexus_score": 55.3,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.385
@@ -1761,7 +1763,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.36
@@ -1797,7 +1799,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-12T15:31:42Z",
+    "last_updated": "2026-12-12T16:01:46Z",
     "sparkline": [
       {
         "p": 0.875
