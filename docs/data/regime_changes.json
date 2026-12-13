@@ -1,5 +1,15 @@
 [
   {
+    "timestamp": "2026-12-13T16:01:54.576822Z",
+    "market_id": "KXGDPYEAR-32",
+    "question": "US real GDP growth in 2032?",
+    "from_regime": "Low Confidence",
+    "to_regime": "Macro-Driven",
+    "metrics_snapshot": {
+      "nexus_score": 9.2
+    }
+  },
+  {
     "timestamp": "2026-12-13T15:31:44.535811Z",
     "market_id": "KXALBERTAREFYES-29",
     "question": "Will Alberta vote to secede from Canada?",
@@ -487,16 +497,6 @@
     "to_regime": "Low Confidence",
     "metrics_snapshot": {
       "nexus_score": 22.6
-    }
-  },
-  {
-    "timestamp": "2026-11-22T20:31:56.095274Z",
-    "market_id": "KXGERELECTION-29MAR25",
-    "question": "Next German federal election winner?",
-    "from_regime": "Macro-Driven",
-    "to_regime": "Low Confidence",
-    "metrics_snapshot": {
-      "nexus_score": 23.9
     }
   }
 ]
