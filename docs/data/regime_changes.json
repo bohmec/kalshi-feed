@@ -1,5 +1,35 @@
 [
   {
+    "timestamp": "2026-12-13T16:31:40.500723Z",
+    "market_id": "KXGDPYEAR-32",
+    "question": "US real GDP growth in 2032?",
+    "from_regime": "Macro-Driven",
+    "to_regime": "Low Confidence",
+    "metrics_snapshot": {
+      "nexus_score": 23.6
+    }
+  },
+  {
+    "timestamp": "2026-12-13T16:31:40.500723Z",
+    "market_id": "KXALBERTAREFYES-29",
+    "question": "Will Alberta vote to secede from Canada?",
+    "from_regime": "Macro-Driven",
+    "to_regime": "Low Confidence",
+    "metrics_snapshot": {
+      "nexus_score": 23.1
+    }
+  },
+  {
+    "timestamp": "2026-12-13T16:31:40.500723Z",
+    "market_id": "KXELONMARS-99",
+    "question": "Will Elon Musk visit Mars in his lifetime?",
+    "from_regime": "Macro-Driven",
+    "to_regime": "Low Confidence",
+    "metrics_snapshot": {
+      "nexus_score": 23.0
+    }
+  },
+  {
     "timestamp": "2026-12-13T16:01:54.576822Z",
     "market_id": "KXGDPYEAR-32",
     "question": "US real GDP growth in 2032?",
@@ -467,36 +497,6 @@
     "to_regime": "Low Confidence",
     "metrics_snapshot": {
       "nexus_score": 23.4
-    }
-  },
-  {
-    "timestamp": "2026-11-24T11:01:37.568286Z",
-    "market_id": "KXPERFORMROLE007",
-    "question": "Next James Bond film: Actress cast as a Bond girl",
-    "from_regime": "Low Confidence",
-    "to_regime": "Macro-Driven",
-    "metrics_snapshot": {
-      "nexus_score": 13.5
-    }
-  },
-  {
-    "timestamp": "2026-11-24T05:31:36.102743Z",
-    "market_id": "KXGTA6SONGS-30",
-    "question": "Grand Theft Auto VI: Songs on radio at launch",
-    "from_regime": "Volatile",
-    "to_regime": "Low Confidence",
-    "metrics_snapshot": {
-      "nexus_score": 21.6
-    }
-  },
-  {
-    "timestamp": "2026-11-22T20:31:56.095274Z",
-    "market_id": "KXPERSONPRESFUENTES-45",
-    "question": "Will Nick Fuentes become President of the United States before 2045?",
-    "from_regime": "Macro-Driven",
-    "to_regime": "Low Confidence",
-    "metrics_snapshot": {
-      "nexus_score": 22.6
     }
   }
 ]
