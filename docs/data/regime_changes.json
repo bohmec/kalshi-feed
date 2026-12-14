@@ -1,5 +1,15 @@
 [
   {
+    "timestamp": "2026-12-14T15:31:17.832879Z",
+    "market_id": "KXUKPARTY-29",
+    "question": "Which party will win the next UK general election?",
+    "from_regime": "Low Confidence",
+    "to_regime": "Macro-Driven",
+    "metrics_snapshot": {
+      "nexus_score": 16.1
+    }
+  },
+  {
     "timestamp": "2026-12-13T16:31:40.500723Z",
     "market_id": "KXGDPYEAR-32",
     "question": "US real GDP growth in 2032?",
@@ -487,16 +497,6 @@
     "to_regime": "Macro-Driven",
     "metrics_snapshot": {
       "nexus_score": 10.3
-    }
-  },
-  {
-    "timestamp": "2026-11-24T12:01:41.201029Z",
-    "market_id": "KXPERFORMROLE007",
-    "question": "Next James Bond film: Actress cast as a Bond girl",
-    "from_regime": "Macro-Driven",
-    "to_regime": "Low Confidence",
-    "metrics_snapshot": {
-      "nexus_score": 23.4
     }
   }
 ]

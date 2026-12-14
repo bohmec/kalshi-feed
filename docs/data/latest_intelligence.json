@@ -9,7 +9,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.255
@@ -45,7 +45,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.9955
@@ -76,12 +76,12 @@
     "question": "2030 FIFA World Cup Champion: Will Spain win the 2030 FIFA Men's World Cup?",
     "current_price": 0.159,
     "volume": 1153352,
-    "nexus_score": 16.8,
+    "nexus_score": 17.0,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
-    "macro_sensitivity": 0.15,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "macro_sensitivity": 0.14,
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.159
@@ -101,7 +101,7 @@
     ],
     "c1": 0.0,
     "c2": 0.0,
-    "c3": 84.7,
+    "c3": 86.0,
     "c4": 13.7,
     "slug": "KXWC-30",
     "platform": "kalshi",
@@ -111,15 +111,15 @@
     "id": "KXPNP-32",
     "question": "When will P vs NP be resolved?: Will P vs NP be resolved before 2040?",
     "current_price": 0.76,
-    "volume": 596837,
-    "nexus_score": 12.5,
+    "volume": 596844,
+    "nexus_score": 13.1,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [
       "Contested"
     ],
-    "macro_sensitivity": 0.33,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "macro_sensitivity": 0.28,
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.76
@@ -139,7 +139,7 @@
     ],
     "c1": 0.0,
     "c2": 0.0,
-    "c3": 67.3,
+    "c3": 72.0,
     "c4": 7.7,
     "slug": "KXPNP-32",
     "platform": "kalshi",
@@ -149,7 +149,7 @@
     "id": "KXAGICO-COMP",
     "question": "When will any company achieve AGI?: Will any company announce that it has achieved Artificial General Intelligence (AGI) before Jan 1, 2031?",
     "current_price": 0.815,
-    "volume": 391420,
+    "volume": 391462,
     "nexus_score": 23.7,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
@@ -157,7 +157,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.815
@@ -195,7 +195,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.465
@@ -207,7 +207,7 @@
         "p": 0.465
       },
       {
-        "p": 0.465
+        "p": 0.525
       },
       {
         "p": 0.52
@@ -233,7 +233,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.335
@@ -264,12 +264,14 @@
     "question": "Which party will win the next UK general election?: The Labour party",
     "current_price": 0.405,
     "volume": 277956,
-    "nexus_score": 17.0,
-    "market_state": "Low Confidence",
-    "display_state": "Fragile",
-    "flags": [],
-    "macro_sensitivity": 0.1,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "nexus_score": 16.1,
+    "market_state": "Macro-Driven",
+    "display_state": "Calibrating",
+    "flags": [
+      "Correlated"
+    ],
+    "macro_sensitivity": 0.16,
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.405
@@ -289,7 +291,7 @@
     ],
     "c1": 0.0,
     "c2": 0.0,
-    "c3": 90.0,
+    "c3": 84.0,
     "c4": 11.7,
     "slug": "KXUKPARTY-29",
     "platform": "kalshi",
@@ -305,7 +307,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.584
@@ -334,29 +336,29 @@
   {
     "id": "KXNCAAFCOACHLEAVE-26KDEB",
     "question": "When will Kalen DeBoer leave Alabama?: Kalen DeBoer out before Jan 1, 2028",
-    "current_price": 0.555,
-    "volume": 164806,
+    "current_price": 0.545,
+    "volume": 165105,
     "nexus_score": 16.0,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.49
       },
       {
-        "p": 0.485
+        "p": 0.445
       },
       {
-        "p": 0.53
+        "p": 0.55
       },
       {
-        "p": 0.495
+        "p": 0.5
       },
       {
-        "p": 0.555
+        "p": 0.545
       }
     ],
     "c1": 0.0,
@@ -377,7 +379,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.195
@@ -413,7 +415,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.705
@@ -444,14 +446,14 @@
     "question": "US real GDP growth in 2035?: GDP growth in 2035?",
     "current_price": 0.135,
     "volume": 157642,
-    "nexus_score": 22.2,
+    "nexus_score": 22.7,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.135
@@ -472,7 +474,7 @@
     "c1": 0.0,
     "c2": 0.0,
     "c3": 100.0,
-    "c4": 7.3,
+    "c4": 9.0,
     "slug": "KXGDPYEAR-35",
     "platform": "kalshi",
     "algorithm_version": "v6"
@@ -482,12 +484,12 @@
     "question": "US real GDP growth in 2033?: GDP growth in 2033?",
     "current_price": 0.16,
     "volume": 157542,
-    "nexus_score": 22.9,
+    "nexus_score": 23.6,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.16
@@ -508,7 +510,7 @@
     "c1": 0.0,
     "c2": 0.0,
     "c3": 100.0,
-    "c4": 9.7,
+    "c4": 12.0,
     "slug": "KXGDPYEAR-33",
     "platform": "kalshi",
     "algorithm_version": "v6"
@@ -523,7 +525,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.0635
@@ -559,7 +561,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.14
@@ -568,7 +570,7 @@
         "p": 0.135
       },
       {
-        "p": 0.135
+        "p": 0.13
       },
       {
         "p": 0.13
@@ -595,7 +597,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.11
@@ -631,7 +633,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.0735
@@ -667,7 +669,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.2
@@ -703,7 +705,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.705
@@ -739,7 +741,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.555
@@ -769,15 +771,15 @@
     "id": "KXRSA2048-RSAB",
     "question": "Will the RSA-2048 challenge number be factored?: Will the RSA-2048 challenge number be factored before 2032?",
     "current_price": 0.76,
-    "volume": 83435,
-    "nexus_score": 23.7,
+    "volume": 83980,
+    "nexus_score": 17.0,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [
       "Contested"
     ],
-    "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "macro_sensitivity": 0.11,
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.67
@@ -797,8 +799,8 @@
     ],
     "c1": 0.0,
     "c2": 0.0,
-    "c3": 100.0,
-    "c4": 12.3,
+    "c3": 89.3,
+    "c4": 12.0,
     "slug": "KXRSA2048-RSAB",
     "platform": "kalshi",
     "algorithm_version": "v6"
@@ -813,7 +815,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.115
@@ -849,7 +851,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.445
@@ -887,7 +889,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.425
@@ -925,7 +927,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.815
@@ -943,7 +945,7 @@
         "p": 0.815
       }
     ],
-    "c1": 0.0,
+    "c1": 0.3,
     "c2": 0.0,
     "c3": 100.0,
     "c4": 11.3,
@@ -961,7 +963,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.335
@@ -997,7 +999,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.695
@@ -1033,7 +1035,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.155
@@ -1062,20 +1064,20 @@
   {
     "id": "USCLIMATE",
     "question": "US meets its climate goals?: By 2030",
-    "current_price": 0.181,
+    "current_price": 0.1805,
     "volume": 65592,
     "nexus_score": 22.2,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.181
       },
       {
-        "p": 0.181
+        "p": 0.183
       },
       {
         "p": 0.181
@@ -1084,7 +1086,7 @@
         "p": 0.181
       },
       {
-        "p": 0.181
+        "p": 0.1805
       }
     ],
     "c1": 0.0,
@@ -1107,7 +1109,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.6315
@@ -1136,19 +1138,16 @@
   {
     "id": "APPLEUS",
     "question": "Courts consider Apple a monopoly?: Before 2030",
-    "current_price": 0.23,
+    "current_price": 0.235,
     "volume": 61985,
     "nexus_score": 22.4,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
-        "p": 0.21
-      },
-      {
         "p": 0.23
       },
       {
@@ -1159,6 +1158,9 @@
       },
       {
         "p": 0.23
+      },
+      {
+        "p": 0.235
       }
     ],
     "c1": 0.0,
@@ -1179,7 +1181,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.2
@@ -1217,7 +1219,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.48
@@ -1253,7 +1255,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.51
@@ -1291,7 +1293,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.36
@@ -1321,13 +1323,13 @@
     "id": "STARSHIPMARS",
     "question": "Starship launches humans to Mars before 2030?: Before 2030",
     "current_price": 0.13,
-    "volume": 56268,
+    "volume": 56269,
     "nexus_score": 22.9,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.13
@@ -1363,7 +1365,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.155
@@ -1401,7 +1403,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.7
@@ -1437,7 +1439,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.17
@@ -1466,20 +1468,20 @@
   {
     "id": "KXSCOTUSAR15-30JAN",
     "question": "Will SCOTUS recognize a right to possess AR-15-style rifles?: Will the Supreme Court rule in favor of Christopher Khaya, Eddie Grant Jr. and other individual plaintiffs in Khaya v. Cook County and Grant v. Higgins?",
-    "current_price": 0.785,
+    "current_price": 0.78,
     "volume": 49724,
-    "nexus_score": 42.9,
+    "nexus_score": 45.5,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.785
       },
       {
-        "p": 0.785
+        "p": 0.78
       },
       {
         "p": 0.785
@@ -1488,11 +1490,11 @@
         "p": 0.785
       },
       {
-        "p": 0.785
+        "p": 0.78
       }
     ],
     "c1": 52.3,
-    "c2": 6.5,
+    "c2": 9.0,
     "c3": 100.0,
     "c4": 2.7,
     "slug": "KXSCOTUSAR15-30JAN",
@@ -1509,7 +1511,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.215
@@ -1545,7 +1547,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.14
@@ -1581,7 +1583,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.335
@@ -1617,7 +1619,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.0615
@@ -1653,7 +1655,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.145
@@ -1691,7 +1693,7 @@
       "Contested"
     ],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.86
@@ -1727,7 +1729,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.365
@@ -1736,7 +1738,7 @@
         "p": 0.365
       },
       {
-        "p": 0.365
+        "p": 0.37
       },
       {
         "p": 0.375
@@ -1747,7 +1749,7 @@
     ],
     "c1": 50.7,
     "c2": 4.1,
-    "c3": 99.3,
+    "c3": 100.0,
     "c4": 10.7,
     "slug": "KXINDIANPM-29APR30",
     "platform": "kalshi",
@@ -1763,7 +1765,7 @@
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.0,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.385
@@ -1794,12 +1796,12 @@
     "question": "The Last of Us S3: Release date: When will \"The Last of Us\" Season 3 be released?",
     "current_price": 0.875,
     "volume": 36232,
-    "nexus_score": 46.0,
+    "nexus_score": 46.8,
     "market_state": "Low Confidence",
     "display_state": "Fragile",
     "flags": [],
     "macro_sensitivity": 0.02,
-    "last_updated": "2026-12-14T15:01:29Z",
+    "last_updated": "2026-12-14T15:31:17Z",
     "sparkline": [
       {
         "p": 0.875
@@ -1818,7 +1820,7 @@
       }
     ],
     "c1": 50.7,
-    "c2": 7.8,
+    "c2": 8.6,
     "c3": 98.0,
     "c4": 11.0,
     "slug": "KXTVSEASONRELEASETHELASTOFUS",
