@@ -1,5 +1,15 @@
 [
   {
+    "timestamp": "2026-12-18T22:01:45.662294Z",
+    "market_id": "KXTAIWANLVL4",
+    "question": "Will the US issue a Level 4 travel advisory for Taiwan?",
+    "from_regime": "Low Confidence",
+    "to_regime": "Volatile",
+    "metrics_snapshot": {
+      "nexus_score": 16.1
+    }
+  },
+  {
     "timestamp": "2026-12-18T21:31:37.338596Z",
     "market_id": "KXPERSONPRESFUENTES-45",
     "question": "Will Nick Fuentes become President of the United States before 2045?",
@@ -487,16 +497,6 @@
     "to_regime": "Low Confidence",
     "metrics_snapshot": {
       "nexus_score": 23.0
-    }
-  },
-  {
-    "timestamp": "2026-11-25T01:32:14.409777Z",
-    "market_id": "KXPERSONPRESMAM-45",
-    "question": "Will Zohran Mamdani become President of the United States before Jan 22, 2045?",
-    "from_regime": "Low Confidence",
-    "to_regime": "Macro-Driven",
-    "metrics_snapshot": {
-      "nexus_score": 15.3
     }
   }
 ]
