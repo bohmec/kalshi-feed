@@ -1,5 +1,15 @@
 [
   {
+    "timestamp": "2026-12-21T15:01:34.140343Z",
+    "market_id": "KXFUSION",
+    "question": "When will nuclear fusion be achieved?",
+    "from_regime": "Low Confidence",
+    "to_regime": "Macro-Driven",
+    "metrics_snapshot": {
+      "nexus_score": 4.1
+    }
+  },
+  {
     "timestamp": "2026-12-20T18:01:33.847170Z",
     "market_id": "KXPERSONPRESFUENTES-45",
     "question": "Will Nick Fuentes become President of the United States before 2045?",
@@ -487,16 +497,6 @@
     "to_regime": "Low Confidence",
     "metrics_snapshot": {
       "nexus_score": 20.8
-    }
-  },
-  {
-    "timestamp": "2026-11-25T19:01:51.315872Z",
-    "market_id": "KXNEXTATLFED-30JAN01",
-    "question": "Who will be the next President of the Federal Reserve Bank of Atlanta?",
-    "from_regime": "Low Confidence",
-    "to_regime": "Macro-Driven",
-    "metrics_snapshot": {
-      "nexus_score": 14.8
     }
   }
 ]
