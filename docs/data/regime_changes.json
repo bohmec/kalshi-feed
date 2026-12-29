@@ -1,5 +1,15 @@
 [
   {
+    "timestamp": "2026-12-29T19:01:29.777218Z",
+    "market_id": "KXTAIWANLVL4",
+    "question": "Will the US issue a Level 4 travel advisory for Taiwan?",
+    "from_regime": "Macro-Driven",
+    "to_regime": "Volatile",
+    "metrics_snapshot": {
+      "nexus_score": 16.2
+    }
+  },
+  {
     "timestamp": "2026-12-29T14:01:14.790623Z",
     "market_id": "KXSPACEDATACENTER-26",
     "question": "Will a 1-megawatt data center go live in orbit?",
@@ -487,16 +497,6 @@
     "to_regime": "Low Confidence",
     "metrics_snapshot": {
       "nexus_score": 15.2
-    }
-  },
-  {
-    "timestamp": "2026-11-30T19:01:04.405603Z",
-    "market_id": "KXGDPYEAR-30",
-    "question": "US real GDP growth in 2030?",
-    "from_regime": "Macro-Driven",
-    "to_regime": "Low Confidence",
-    "metrics_snapshot": {
-      "nexus_score": 37.7
     }
   }
 ]
